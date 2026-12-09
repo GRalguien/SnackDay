@@ -94,11 +94,26 @@
             max-width: 1000px;
             margin: 35px auto;
             padding: 0 20px;
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-            gap: 24px;
+            display: block;
+           
         }
+.bloque-grupo {
+    margin-top: 24px;
+}
 
+.titulo-grupo {
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-bottom: 16px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid #e6e9f0;
+}
+
+.grid-grupo {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 24px;
+}
         .producto {
             background: white;
             border-radius: 20px;
@@ -362,6 +377,7 @@
         const PRODUCTOS = [
             {
                 id: 1,
+                grupo: "Refrescos",
                 nombre: "CocaCola",
                 emoji: "🥤",
                 desc: "Lata 33cl bien fría",
@@ -374,6 +390,7 @@
             },
             {
                 id: 2,
+                grupo: "Chocolatinas",
                 nombre: "Chocolatina con Leche",
                 emoji: "🍫",
                 desc: "Tableta clásica crujiente",
